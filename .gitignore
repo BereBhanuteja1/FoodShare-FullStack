@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+backend/foodshare.db
+
+# Node
+node_modules/
+dist/
+
+# Editors
+.vscode/
+.DS_Store
